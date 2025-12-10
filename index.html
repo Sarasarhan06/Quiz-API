@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz API</title>
+    <link rel="stylesheet" href="style.css"> <!--lien vers le ficher css -->
+</head>
+<body>
+    <div class="container"> <!-- bloc qui contien tout le quiz -->
+        <h1>Quiz</h1>
+        <div id="quiz-box"> <!--contient le quiz en entier-->
+            <div id="progress"> <!-- affiche le numéro de la qst en cours-->
+                Question <span id="current">suivicurrent + 1</span> / 4 <!--max qst possible 4-->
+            </div>
+
+            <div id="question"></div>
+
+            <ul id="choices"></ul> <!--liste des réponses -->
+
+            <button id="next-btn" class="hidden">Suivant</button><!-- bouton pour passer a la qst suivante -->
+        </div>
+    </div>
+
+    <script src="script.js"></script> <!--inclure le js -->
+</body>
+</html>
